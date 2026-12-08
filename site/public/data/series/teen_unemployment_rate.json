@@ -14191,6 +14191,38 @@
       "rolling_6": 13.983333333333333,
       "rolling_12": 14.375,
       "index_first_100": 93.91891891891892
+    },
+    {
+      "indicator_id": "teen_unemployment_rate",
+      "date": "2026-11-01",
+      "value": 13.5,
+      "source": "bls_public_api",
+      "series_id": "LNS14000012",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "teen_unemployment_rate|US",
+      "change_1": -0.40000000000000036,
+      "pct_change_1": -2.877697841726623,
+      "change_3": -0.5999999999999996,
+      "pct_change_3": -4.255319148936165,
+      "change_4": 1.4000000000000004,
+      "pct_change_4": 11.570247933884303,
+      "change_6": -1.1999999999999993,
+      "pct_change_6": -8.163265306122447,
+      "change_12": -2.8000000000000007,
+      "pct_change_12": -17.177914110429448,
+      "rolling_3": 13.96666666666667,
+      "rolling_4": 14.0,
+      "rolling_6": 13.783333333333333,
+      "rolling_12": 14.141666666666667,
+      "index_first_100": 91.21621621621621
     }
   ]
 }

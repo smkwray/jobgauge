@@ -14191,6 +14191,38 @@
       "rolling_6": 169875.33333333334,
       "rolling_12": 170276.5,
       "index_first_100": 135.64247852312192
+    },
+    {
+      "indicator_id": "civilian_labor_force_level",
+      "date": "2026-11-01",
+      "value": 170505.0,
+      "source": "bls_public_api",
+      "series_id": "LNS11000000",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "civilian_labor_force_level|US",
+      "change_1": -178.0,
+      "pct_change_1": -0.10428689441830397,
+      "change_3": 728.0,
+      "pct_change_3": 0.4287977759060313,
+      "change_4": 1411.0,
+      "pct_change_4": 0.8344471122570862,
+      "change_6": 427.0,
+      "pct_change_6": 0.2510612777666621,
+      "change_12": -1036.0,
+      "pct_change_12": -0.6039372511527863,
+      "rolling_3": 170483.33333333334,
+      "rolling_4": 170306.75,
+      "rolling_6": 169946.5,
+      "rolling_12": 170190.16666666666,
+      "index_first_100": 135.50102119475812
     }
   ]
 }

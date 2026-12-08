@@ -14190,6 +14190,38 @@
       "rolling_6": 11.316666666666668,
       "rolling_12": 11.141666666666666,
       "index_first_100": 233.33333333333334
+    },
+    {
+      "indicator_id": "median_weeks_unemployed",
+      "date": "2026-11-01",
+      "value": 12.2,
+      "source": "bls_public_api",
+      "series_id": "LNS13008276",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Weeks",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "median_weeks_unemployed|US",
+      "change_1": 0.29999999999999893,
+      "pct_change_1": 2.5210084033613356,
+      "change_3": 0.7999999999999989,
+      "pct_change_3": 7.017543859649122,
+      "change_4": 1.6999999999999993,
+      "pct_change_4": 16.190476190476176,
+      "change_6": 0.5999999999999996,
+      "pct_change_6": 5.1724137931034475,
+      "change_12": 2.3999999999999986,
+      "pct_change_12": 24.489795918367328,
+      "rolling_3": 11.866666666666665,
+      "rolling_4": 11.75,
+      "rolling_6": 11.416666666666666,
+      "rolling_12": 11.341666666666667,
+      "index_first_100": 239.2156862745098
     }
   ]
 }

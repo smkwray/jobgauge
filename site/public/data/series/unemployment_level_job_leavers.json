@@ -14193,6 +14193,38 @@
       "rolling_6": 817.6666666666666,
       "rolling_12": 853.8333333333334,
       "index_first_100": 67.96805678793257
+    },
+    {
+      "indicator_id": "unemployment_level_job_leavers",
+      "date": "2026-11-01",
+      "value": 842.0,
+      "source": "bls_public_api",
+      "series_id": "LNS13023705",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_level_job_leavers|US",
+      "change_1": 76.0,
+      "pct_change_1": 9.921671018276768,
+      "change_3": -72.0,
+      "pct_change_3": -7.877461706783373,
+      "change_4": 49.0,
+      "pct_change_4": 6.179066834804536,
+      "change_6": -74.0,
+      "pct_change_6": -8.078602620087338,
+      "change_12": -19.0,
+      "pct_change_12": -2.2067363530778206,
+      "rolling_3": 783.0,
+      "rolling_4": 815.75,
+      "rolling_6": 805.3333333333334,
+      "rolling_12": 852.25,
+      "index_first_100": 74.71162377994676
     }
   ]
 }

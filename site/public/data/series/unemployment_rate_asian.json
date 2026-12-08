@@ -9199,6 +9199,38 @@
       "rolling_6": 3.433333333333333,
       "rolling_12": 3.65,
       "index_first_100": 50.90909090909091
+    },
+    {
+      "indicator_id": "unemployment_rate_asian",
+      "date": "2026-11-01",
+      "value": 3.5,
+      "source": "bls_public_api",
+      "series_id": "LNS14032183",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_rate_asian|US",
+      "change_1": 0.7000000000000002,
+      "pct_change_1": 25.0,
+      "change_3": 0.2999999999999998,
+      "pct_change_3": 9.375,
+      "change_4": -0.5,
+      "pct_change_4": -12.5,
+      "change_6": -0.2999999999999998,
+      "pct_change_6": -7.894736842105255,
+      "change_12": -0.10000000000000009,
+      "pct_change_12": -2.777777777777779,
+      "rolling_3": 3.0666666666666664,
+      "rolling_4": 3.0999999999999996,
+      "rolling_6": 3.383333333333333,
+      "rolling_12": 3.641666666666666,
+      "index_first_100": 63.63636363636363
     }
   ]
 }

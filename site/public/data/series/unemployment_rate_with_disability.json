@@ -7118,6 +7118,38 @@
       "rolling_6": 8.25,
       "rolling_12": 7.933333333333334,
       "index_first_100": 81.72043010752688
+    },
+    {
+      "indicator_id": "unemployment_rate_with_disability",
+      "date": "2026-11-01",
+      "value": 8.0,
+      "source": "bls_public_api",
+      "series_id": "LNU04074597",
+      "frequency": "M",
+      "seasonal_adjustment": "NSA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_rate_with_disability|US",
+      "change_1": 0.40000000000000036,
+      "pct_change_1": 5.263157894736836,
+      "change_3": 0.20000000000000018,
+      "pct_change_3": 2.564102564102577,
+      "change_4": -0.9000000000000004,
+      "pct_change_4": -10.1123595505618,
+      "change_6": -1.0999999999999996,
+      "pct_change_6": -12.08791208791209,
+      "change_12": 1.0,
+      "pct_change_12": 14.28571428571428,
+      "rolling_3": 7.699999999999999,
+      "rolling_4": 7.725,
+      "rolling_6": 8.066666666666668,
+      "rolling_12": 8.016666666666667,
+      "index_first_100": 86.02150537634408
     }
   ]
 }

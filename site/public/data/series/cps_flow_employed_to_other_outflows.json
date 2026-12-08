@@ -14160,6 +14160,38 @@
       "rolling_6": 56.333333333333336,
       "rolling_12": 139.0,
       "index_first_100": 164.0
+    },
+    {
+      "indicator_id": "cps_flow_employed_to_other_outflows",
+      "date": "2026-11-01",
+      "value": 39.0,
+      "source": "bls_public_api",
+      "series_id": "LNS18200000",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "cps_flow_employed_to_other_outflows|US",
+      "change_1": -2.0,
+      "pct_change_1": -4.878048780487809,
+      "change_3": 12.0,
+      "pct_change_3": 44.44444444444444,
+      "change_4": -123.0,
+      "pct_change_4": -75.92592592592592,
+      "change_6": -15.0,
+      "pct_change_6": -27.77777777777778,
+      "change_12": null,
+      "pct_change_12": null,
+      "rolling_3": 35.666666666666664,
+      "rolling_4": 33.5,
+      "rolling_6": 53.833333333333336,
+      "rolling_12": 130.66666666666666,
+      "index_first_100": 156.0
     }
   ]
 }

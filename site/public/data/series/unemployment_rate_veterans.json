@@ -10350,6 +10350,38 @@
       "rolling_6": 3.516666666666666,
       "rolling_12": 3.7083333333333335,
       "index_first_100": 84.375
+    },
+    {
+      "indicator_id": "unemployment_rate_veterans",
+      "date": "2026-11-01",
+      "value": 3.2,
+      "source": "bls_public_api",
+      "series_id": "LNU04049526",
+      "frequency": "M",
+      "seasonal_adjustment": "NSA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_rate_veterans|US",
+      "change_1": 0.5,
+      "pct_change_1": 18.518518518518512,
+      "change_3": -0.19999999999999973,
+      "pct_change_3": -5.88235294117646,
+      "change_4": -1.0,
+      "pct_change_4": -23.809523809523814,
+      "change_6": 0.0,
+      "pct_change_6": 0.0,
+      "change_12": -0.19999999999999973,
+      "pct_change_12": -5.88235294117646,
+      "rolling_3": 3.1333333333333333,
+      "rolling_4": 3.2,
+      "rolling_6": 3.516666666666666,
+      "rolling_12": 3.691666666666667,
+      "index_first_100": 100.0
     }
   ]
 }

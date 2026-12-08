@@ -12658,6 +12658,38 @@
       "rolling_6": 7.8500000000000005,
       "rolling_12": 8.033333333333333,
       "index_first_100": 67.52136752136752
+    },
+    {
+      "indicator_id": "u6_underemployment_rate",
+      "date": "2026-11-01",
+      "value": 7.5,
+      "source": "bls_public_api",
+      "series_id": "LNS13327709",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "u6_underemployment_rate|US",
+      "change_1": -0.40000000000000036,
+      "pct_change_1": -5.063291139240511,
+      "change_3": -0.20000000000000018,
+      "pct_change_3": -2.5974025974025983,
+      "change_4": -0.40000000000000036,
+      "pct_change_4": -5.063291139240511,
+      "change_6": -0.5999999999999996,
+      "pct_change_6": -7.4074074074074066,
+      "change_12": -1.1999999999999993,
+      "pct_change_12": -13.793103448275856,
+      "rolling_3": 7.666666666666667,
+      "rolling_4": 7.675000000000001,
+      "rolling_6": 7.75,
+      "rolling_12": 7.933333333333334,
+      "index_first_100": 64.1025641025641
     }
   ]
 }

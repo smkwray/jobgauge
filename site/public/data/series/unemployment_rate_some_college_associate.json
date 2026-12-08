@@ -13425,6 +13425,38 @@
       "rolling_6": 3.6666666666666674,
       "rolling_12": 3.6,
       "index_first_100": 69.64285714285715
+    },
+    {
+      "indicator_id": "unemployment_rate_some_college_associate",
+      "date": "2026-11-01",
+      "value": 3.7,
+      "source": "bls_public_api",
+      "series_id": "LNS14027689",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_rate_some_college_associate|US",
+      "change_1": -0.19999999999999973,
+      "pct_change_1": -5.128205128205121,
+      "change_3": 0.0,
+      "pct_change_3": 0.0,
+      "change_4": 0.10000000000000009,
+      "pct_change_4": 2.77777777777779,
+      "change_6": 0.10000000000000009,
+      "pct_change_6": 2.77777777777779,
+      "change_12": 0.20000000000000018,
+      "pct_change_12": 5.714285714285716,
+      "rolling_3": 3.7333333333333307,
+      "rolling_4": 3.725,
+      "rolling_6": 3.6833333333333336,
+      "rolling_12": 3.6166666666666667,
+      "index_first_100": 66.07142857142858
     }
   ]
 }

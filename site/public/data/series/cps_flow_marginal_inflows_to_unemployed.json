@@ -14160,6 +14160,38 @@
       "rolling_6": 17.0,
       "rolling_12": 19.09090909090909,
       "index_first_100": 81.25
+    },
+    {
+      "indicator_id": "cps_flow_marginal_inflows_to_unemployed",
+      "date": "2026-11-01",
+      "value": 28.0,
+      "source": "bls_public_api",
+      "series_id": "LNS17700000",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "cps_flow_marginal_inflows_to_unemployed|US",
+      "change_1": 15.0,
+      "pct_change_1": 115.38461538461537,
+      "change_3": 9.0,
+      "pct_change_3": 47.36842105263157,
+      "change_4": 16.0,
+      "pct_change_4": 133.33333333333334,
+      "change_6": 8.0,
+      "pct_change_6": 39.99999999999999,
+      "change_12": null,
+      "pct_change_12": null,
+      "rolling_3": 14.333333333333334,
+      "rolling_4": 15.5,
+      "rolling_6": 18.333333333333332,
+      "rolling_12": 19.833333333333332,
+      "index_first_100": 175.0
     }
   ]
 }

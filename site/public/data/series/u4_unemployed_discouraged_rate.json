@@ -12657,6 +12657,38 @@
       "rolling_6": 4.45,
       "rolling_12": 4.541666666666667,
       "index_first_100": 62.85714285714287
+    },
+    {
+      "indicator_id": "u4_unemployed_discouraged_rate",
+      "date": "2026-11-01",
+      "value": 4.2,
+      "source": "bls_public_api",
+      "series_id": "LNS13327707",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "u4_unemployed_discouraged_rate|US",
+      "change_1": -0.20000000000000018,
+      "pct_change_1": -4.545454545454552,
+      "change_3": -0.20000000000000018,
+      "pct_change_3": -4.545454545454552,
+      "change_4": -0.20000000000000018,
+      "pct_change_4": -4.545454545454552,
+      "change_6": -0.39999999999999947,
+      "pct_change_6": -8.695652173913038,
+      "change_12": -0.7000000000000002,
+      "pct_change_12": -14.28571428571429,
+      "rolling_3": 4.333333333333333,
+      "rolling_4": 4.3500000000000005,
+      "rolling_6": 4.383333333333334,
+      "rolling_12": 4.483333333333333,
+      "index_first_100": 60.0
     }
   ]
 }

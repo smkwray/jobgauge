@@ -14191,6 +14191,38 @@
       "rolling_6": 2103.3333333333335,
       "rolling_12": 2214.0,
       "index_first_100": 68.04640953276889
+    },
+    {
+      "indicator_id": "unemployment_duration_less_5_weeks",
+      "date": "2026-11-01",
+      "value": 1917.0,
+      "source": "bls_public_api",
+      "series_id": "LNS13008396",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_duration_less_5_weeks|US",
+      "change_1": -253.0,
+      "pct_change_1": -11.658986175115205,
+      "change_3": -83.0,
+      "pct_change_3": -4.149999999999999,
+      "change_4": -43.0,
+      "pct_change_4": -2.1938775510204067,
+      "change_6": -293.0,
+      "pct_change_6": -13.257918552036196,
+      "change_12": -623.0,
+      "pct_change_12": -24.527559055118108,
+      "rolling_3": 2061.6666666666665,
+      "rolling_4": 2046.25,
+      "rolling_6": 2054.5,
+      "rolling_12": 2162.0833333333335,
+      "index_first_100": 60.11288805268109
     }
   ]
 }

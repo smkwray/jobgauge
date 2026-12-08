@@ -12657,6 +12657,38 @@
       "rolling_6": 457.0,
       "rolling_12": 472.75,
       "index_first_100": 78.45884413309983
+    },
+    {
+      "indicator_id": "discouraged_workers",
+      "date": "2026-11-01",
+      "value": 328.0,
+      "source": "bls_public_api",
+      "series_id": "LNS15026645",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "discouraged_workers|US",
+      "change_1": -120.0,
+      "pct_change_1": -26.785714285714292,
+      "change_3": -113.0,
+      "pct_change_3": -25.623582766439913,
+      "change_4": -148.0,
+      "pct_change_4": -31.092436974789916,
+      "change_6": -158.0,
+      "pct_change_6": -32.51028806584362,
+      "change_12": -316.0,
+      "pct_change_12": -49.068322981366464,
+      "rolling_3": 396.6666666666667,
+      "rolling_4": 407.75,
+      "rolling_6": 430.6666666666667,
+      "rolling_12": 446.4166666666667,
+      "index_first_100": 57.4430823117338
     }
   ]
 }

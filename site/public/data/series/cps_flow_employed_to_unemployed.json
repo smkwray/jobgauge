@@ -14163,6 +14163,38 @@
       "rolling_6": 1471.0,
       "rolling_12": 1517.8181818181818,
       "index_first_100": 85.62808557323093
+    },
+    {
+      "indicator_id": "cps_flow_employed_to_unemployed",
+      "date": "2026-11-01",
+      "value": 1170.0,
+      "source": "bls_public_api",
+      "series_id": "LNS17400000",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "cps_flow_employed_to_unemployed|US",
+      "change_1": -391.0,
+      "pct_change_1": -25.04804612427931,
+      "change_3": -335.0,
+      "pct_change_3": -22.259136212624586,
+      "change_4": -91.0,
+      "pct_change_4": -7.216494845360821,
+      "change_6": -284.0,
+      "pct_change_6": -19.532324621733153,
+      "change_12": null,
+      "pct_change_12": null,
+      "rolling_3": 1392.3333333333333,
+      "rolling_4": 1420.5,
+      "rolling_6": 1423.6666666666667,
+      "rolling_12": 1488.8333333333333,
+      "index_first_100": 64.1799232035107
     }
   ]
 }

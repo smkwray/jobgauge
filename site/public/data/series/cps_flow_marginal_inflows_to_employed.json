@@ -14160,6 +14160,38 @@
       "rolling_6": 62.166666666666664,
       "rolling_12": 122.0909090909091,
       "index_first_100": 86.79245283018868
+    },
+    {
+      "indicator_id": "cps_flow_marginal_inflows_to_employed",
+      "date": "2026-11-01",
+      "value": 39.0,
+      "source": "bls_public_api",
+      "series_id": "LNS17300000",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "cps_flow_marginal_inflows_to_employed|US",
+      "change_1": -7.0,
+      "pct_change_1": -15.217391304347828,
+      "change_3": -59.0,
+      "pct_change_3": -60.204081632653065,
+      "change_4": -15.0,
+      "pct_change_4": -27.77777777777778,
+      "change_6": 1.0,
+      "pct_change_6": 2.6315789473684292,
+      "change_12": null,
+      "pct_change_12": null,
+      "rolling_3": 51.333333333333336,
+      "rolling_4": 63.0,
+      "rolling_6": 62.333333333333336,
+      "rolling_12": 115.16666666666667,
+      "index_first_100": 73.58490566037736
     }
   ]
 }

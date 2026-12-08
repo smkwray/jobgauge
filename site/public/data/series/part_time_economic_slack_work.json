@@ -14194,6 +14194,38 @@
       "rolling_6": 3042.5,
       "rolling_12": 3129.25,
       "index_first_100": 133.22408848832447
+    },
+    {
+      "indicator_id": "part_time_economic_slack_work",
+      "date": "2026-11-01",
+      "value": 2906.0,
+      "source": "bls_public_api",
+      "series_id": "LNS12032195",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "part_time_economic_slack_work|US",
+      "change_1": -346.0,
+      "pct_change_1": -10.63960639606396,
+      "change_3": 91.0,
+      "pct_change_3": 3.232682060390757,
+      "change_4": -113.0,
+      "pct_change_4": -3.7429612454455086,
+      "change_6": -357.0,
+      "pct_change_6": -10.940851976708554,
+      "change_12": -539.0,
+      "pct_change_12": -15.645863570391871,
+      "rolling_3": 3018.0,
+      "rolling_4": 2967.25,
+      "rolling_6": 2983.0,
+      "rolling_12": 3084.3333333333335,
+      "index_first_100": 119.04956984842279
     }
   ]
 }

@@ -14191,6 +14191,38 @@
       "rolling_6": 3.6666666666666665,
       "rolling_12": 3.7000000000000006,
       "index_first_100": 80.43478260869567
+    },
+    {
+      "indicator_id": "unemployment_rate_white",
+      "date": "2026-11-01",
+      "value": 3.5,
+      "source": "bls_public_api",
+      "series_id": "LNS14000003",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_rate_white|US",
+      "change_1": -0.20000000000000018,
+      "pct_change_1": -5.405405405405405,
+      "change_3": -0.20000000000000018,
+      "pct_change_3": -5.405405405405405,
+      "change_4": -0.10000000000000009,
+      "pct_change_4": -2.777777777777779,
+      "change_6": -0.2999999999999998,
+      "pct_change_6": -7.894736842105255,
+      "change_12": -0.3999999999999999,
+      "pct_change_12": -10.256410256410254,
+      "rolling_3": 3.600000000000001,
+      "rolling_4": 3.625,
+      "rolling_6": 3.616666666666667,
+      "rolling_12": 3.6666666666666665,
+      "index_first_100": 76.08695652173914
     }
   ]
 }

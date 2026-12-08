@@ -14193,6 +14193,38 @@
       "rolling_6": 2215.3333333333335,
       "rolling_12": 2271.0833333333335,
       "index_first_100": 127.61111111111111
+    },
+    {
+      "indicator_id": "unemployment_level_reentrants",
+      "date": "2026-11-01",
+      "value": 2238.0,
+      "source": "bls_public_api",
+      "series_id": "LNS13023557",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_level_reentrants|US",
+      "change_1": -59.0,
+      "pct_change_1": -2.5685676969960825,
+      "change_3": 101.0,
+      "pct_change_3": 4.72625175479644,
+      "change_4": 115.0,
+      "pct_change_4": 5.416862929816291,
+      "change_6": 29.0,
+      "pct_change_6": 1.3128112267994485,
+      "change_12": -362.0,
+      "pct_change_12": -13.923076923076927,
+      "rolling_3": 2274.6666666666665,
+      "rolling_4": 2240.25,
+      "rolling_6": 2220.1666666666665,
+      "rolling_12": 2240.9166666666665,
+      "index_first_100": 124.33333333333334
     }
   ]
 }

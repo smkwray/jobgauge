@@ -14193,6 +14193,38 @@
       "rolling_6": 774.8333333333334,
       "rolling_12": 781.9166666666666,
       "index_first_100": 110.19830028328612
+    },
+    {
+      "indicator_id": "unemployment_level_new_entrants",
+      "date": "2026-11-01",
+      "value": 678.0,
+      "source": "bls_public_api",
+      "series_id": "LNS13023569",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_level_new_entrants|US",
+      "change_1": -100.0,
+      "pct_change_1": -12.853470437018,
+      "change_3": -24.0,
+      "pct_change_3": -3.4188034188034178,
+      "change_4": -83.0,
+      "pct_change_4": -10.906701708278577,
+      "change_6": -140.0,
+      "pct_change_6": -17.114914425427873,
+      "change_12": -96.0,
+      "pct_change_12": -12.4031007751938,
+      "rolling_3": 758.0,
+      "rolling_4": 744.0,
+      "rolling_6": 751.5,
+      "rolling_12": 773.9166666666666,
+      "index_first_100": 96.03399433427762
     }
   ]
 }

@@ -13424,6 +13424,38 @@
       "rolling_6": 5.283333333333332,
       "rolling_12": 5.608333333333333,
       "index_first_100": 53.703703703703695
+    },
+    {
+      "indicator_id": "unemployment_rate_less_than_high_school",
+      "date": "2026-11-01",
+      "value": 5.0,
+      "source": "bls_public_api",
+      "series_id": "LNS14027659",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_rate_less_than_high_school|US",
+      "change_1": -0.7999999999999998,
+      "pct_change_1": -13.793103448275856,
+      "change_3": 0.2999999999999998,
+      "pct_change_3": 6.382978723404253,
+      "change_4": -0.40000000000000036,
+      "pct_change_4": -7.407407407407418,
+      "change_6": -1.0,
+      "pct_change_6": -16.666666666666664,
+      "change_12": -1.7999999999999998,
+      "pct_change_12": -26.470588235294112,
+      "rolling_3": 5.033333333333334,
+      "rolling_4": 4.950000000000001,
+      "rolling_6": 5.116666666666666,
+      "rolling_12": 5.458333333333333,
+      "index_first_100": 46.29629629629629
     }
   ]
 }

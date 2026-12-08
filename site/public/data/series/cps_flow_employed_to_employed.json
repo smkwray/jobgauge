@@ -14162,6 +14162,38 @@
       "rolling_6": 156254.66666666666,
       "rolling_12": 156402.63636363635,
       "index_first_100": 137.8600967883854
+    },
+    {
+      "indicator_id": "cps_flow_employed_to_employed",
+      "date": "2026-11-01",
+      "value": 157763.0,
+      "source": "bls_public_api",
+      "series_id": "LNS17000000",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "cps_flow_employed_to_employed|US",
+      "change_1": 1085.0,
+      "pct_change_1": 0.6925030955207578,
+      "change_3": 1741.0,
+      "pct_change_3": 1.1158682749868643,
+      "change_4": 1915.0,
+      "pct_change_4": 1.2287613572198541,
+      "change_6": 1555.0,
+      "pct_change_6": 0.9954675816859604,
+      "change_12": null,
+      "pct_change_12": null,
+      "rolling_3": 157034.0,
+      "rolling_4": 156781.0,
+      "rolling_6": 156513.83333333334,
+      "rolling_12": 156516.0,
+      "index_first_100": 138.81478222613285
     }
   ]
 }

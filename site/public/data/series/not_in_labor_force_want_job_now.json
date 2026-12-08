@@ -12656,6 +12656,38 @@
       "rolling_6": 5952.166666666667,
       "rolling_12": 6001.916666666667,
       "index_first_100": 89.6028558679161
+    },
+    {
+      "indicator_id": "not_in_labor_force_want_job_now",
+      "date": "2026-11-01",
+      "value": 5477.0,
+      "source": "bls_public_api",
+      "series_id": "LNS15026639",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "not_in_labor_force_want_job_now|US",
+      "change_1": -547.0,
+      "pct_change_1": -9.080345285524572,
+      "change_3": -270.0,
+      "pct_change_3": -4.698103358273887,
+      "change_4": -443.0,
+      "pct_change_4": -7.483108108108105,
+      "change_6": -710.0,
+      "pct_change_6": -11.4756748020042,
+      "change_12": -662.0,
+      "pct_change_12": -10.783515230493567,
+      "rolling_3": 5763.666666666667,
+      "rolling_4": 5759.5,
+      "rolling_6": 5833.833333333333,
+      "rolling_12": 5946.75,
+      "index_first_100": 81.46660716941841
     }
   ]
 }

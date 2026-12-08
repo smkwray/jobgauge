@@ -14191,6 +14191,38 @@
       "rolling_6": 27.0,
       "rolling_12": 26.09166666666667,
       "index_first_100": 284.5360824742269
+    },
+    {
+      "indicator_id": "long_term_unemployed_share",
+      "date": "2026-11-01",
+      "value": 28.0,
+      "source": "bls_public_api",
+      "series_id": "LNS13025703",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "long_term_unemployed_share|US",
+      "change_1": 0.3999999999999986,
+      "pct_change_1": 1.4492753623188248,
+      "change_3": 1.0,
+      "pct_change_3": 3.703703703703698,
+      "change_4": 2.5,
+      "pct_change_4": 9.80392156862746,
+      "change_6": 0.5,
+      "pct_change_6": 1.8181818181818077,
+      "change_12": 3.6000000000000014,
+      "pct_change_12": 14.754098360655753,
+      "rolling_3": 27.566666666666674,
+      "rolling_4": 27.424999999999997,
+      "rolling_6": 27.083333333333332,
+      "rolling_12": 26.391666666666666,
+      "index_first_100": 288.65979381443304
     }
   ]
 }

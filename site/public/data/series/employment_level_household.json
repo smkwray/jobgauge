@@ -14191,6 +14191,38 @@
       "rolling_6": 162787.5,
       "rolling_12": 162996.33333333334,
       "index_first_100": 137.3980735801681
+    },
+    {
+      "indicator_id": "employment_level_household",
+      "date": "2026-11-01",
+      "value": 163637.0,
+      "source": "bls_public_api",
+      "series_id": "LNS12000000",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "employment_level_household|US",
+      "change_1": 22.0,
+      "pct_change_1": 0.013446199920541524,
+      "change_3": 891.0,
+      "pct_change_3": 0.5474788934904717,
+      "change_4": 1460.0,
+      "pct_change_4": 0.9002509603704523,
+      "change_6": 866.0,
+      "pct_change_6": 0.5320358049038187,
+      "change_12": -123.0,
+      "pct_change_12": -0.07510991695163227,
+      "rolling_3": 163468.0,
+      "rolling_4": 163287.5,
+      "rolling_6": 162931.83333333334,
+      "rolling_12": 162986.08333333334,
+      "index_first_100": 137.41654839982868
     }
   ]
 }

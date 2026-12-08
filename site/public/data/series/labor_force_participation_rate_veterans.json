@@ -10350,6 +10350,38 @@
       "rolling_6": 48.25,
       "rolling_12": 48.09166666666667,
       "index_first_100": 79.5644891122278
+    },
+    {
+      "indicator_id": "labor_force_participation_rate_veterans",
+      "date": "2026-11-01",
+      "value": 48.6,
+      "source": "bls_public_api",
+      "series_id": "LNU01349526",
+      "frequency": "M",
+      "seasonal_adjustment": "NSA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "labor_force_participation_rate_veterans|US",
+      "change_1": 1.1000000000000014,
+      "pct_change_1": 2.3157894736842044,
+      "change_3": -0.19999999999999574,
+      "pct_change_3": -0.4098360655737654,
+      "change_4": 0.3999999999999986,
+      "pct_change_4": 0.8298755186721962,
+      "change_6": 0.20000000000000284,
+      "pct_change_6": 0.4132231404958775,
+      "change_12": 0.6000000000000014,
+      "pct_change_12": 1.2499999999999956,
+      "rolling_3": 48.13333333333333,
+      "rolling_4": 48.3,
+      "rolling_6": 48.28333333333333,
+      "rolling_12": 48.14166666666666,
+      "index_first_100": 81.4070351758794
     }
   ]
 }

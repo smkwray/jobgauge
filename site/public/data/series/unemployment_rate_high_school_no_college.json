@@ -13424,6 +13424,38 @@
       "rolling_6": 4.2,
       "rolling_12": 4.366666666666667,
       "index_first_100": 55.88235294117647
+    },
+    {
+      "indicator_id": "unemployment_rate_high_school_no_college",
+      "date": "2026-11-01",
+      "value": 3.8,
+      "source": "bls_public_api",
+      "series_id": "LNS14027660",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "unemployment_rate_high_school_no_college|US",
+      "change_1": 0.0,
+      "pct_change_1": 0.0,
+      "change_3": -0.6000000000000005,
+      "pct_change_3": -13.636363636363647,
+      "change_4": -0.20000000000000018,
+      "pct_change_4": -5.000000000000004,
+      "change_6": -0.6000000000000005,
+      "pct_change_6": -13.636363636363647,
+      "change_12": -0.6000000000000005,
+      "pct_change_12": -13.636363636363647,
+      "rolling_3": 3.999999999999998,
+      "rolling_4": 4.1,
+      "rolling_6": 4.1000000000000005,
+      "rolling_12": 4.316666666666666,
+      "index_first_100": 55.88235294117647
     }
   ]
 }

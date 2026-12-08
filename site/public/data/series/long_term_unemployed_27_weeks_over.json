@@ -14191,6 +14191,38 @@
       "rolling_6": 1922.1666666666667,
       "rolling_12": 1896.4166666666667,
       "index_first_100": 303.86996904024767
+    },
+    {
+      "indicator_id": "long_term_unemployed_27_weeks_over",
+      "date": "2026-11-01",
+      "value": 1921.0,
+      "source": "bls_public_api",
+      "series_id": "LNS13008636",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "long_term_unemployed_27_weeks_over|US",
+      "change_1": -42.0,
+      "pct_change_1": -2.139582272032603,
+      "change_3": -9.0,
+      "pct_change_3": -0.4663212435233155,
+      "change_4": 150.0,
+      "pct_change_4": 8.469791078486733,
+      "change_6": -67.0,
+      "pct_change_6": -3.370221327967804,
+      "change_12": 11.0,
+      "pct_change_12": 0.5759162303665022,
+      "rolling_3": 1942.6666666666667,
+      "rolling_4": 1939.5,
+      "rolling_6": 1911.0,
+      "rolling_12": 1897.3333333333333,
+      "index_first_100": 297.3684210526316
     }
   ]
 }

@@ -14192,6 +14192,38 @@
       "rolling_6": 1306.6666666666667,
       "rolling_12": 1335.5833333333333,
       "index_first_100": 57.868252516010976
+    },
+    {
+      "indicator_id": "part_time_economic_could_only_find_part_time",
+      "date": "2026-11-01",
+      "value": 1267.0,
+      "source": "bls_public_api",
+      "series_id": "LNS12032196",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of persons",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "part_time_economic_could_only_find_part_time|US",
+      "change_1": 2.0,
+      "pct_change_1": 0.15810276679841806,
+      "change_3": 4.0,
+      "pct_change_3": 0.3167062549485289,
+      "change_4": -161.0,
+      "pct_change_4": -11.274509803921573,
+      "change_6": 59.0,
+      "pct_change_6": 4.884105960264895,
+      "change_12": -383.0,
+      "pct_change_12": -23.212121212121218,
+      "rolling_3": 1266.3333333333333,
+      "rolling_4": 1265.5,
+      "rolling_6": 1316.5,
+      "rolling_12": 1303.6666666666667,
+      "index_first_100": 57.959743824336684
     }
   ]
 }

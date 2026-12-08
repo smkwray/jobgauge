@@ -12658,6 +12658,38 @@
       "rolling_6": 5.133333333333334,
       "rolling_12": 5.225,
       "index_first_100": 63.74999999999999
+    },
+    {
+      "indicator_id": "u5_unemployed_marginally_attached_rate",
+      "date": "2026-11-01",
+      "value": 4.9,
+      "source": "bls_public_api",
+      "series_id": "LNS13327708",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "u5_unemployed_marginally_attached_rate|US",
+      "change_1": -0.1999999999999993,
+      "pct_change_1": -3.9215686274509665,
+      "change_3": -0.1999999999999993,
+      "pct_change_3": -3.9215686274509665,
+      "change_4": -0.1999999999999993,
+      "pct_change_4": -3.9215686274509665,
+      "change_6": -0.39999999999999947,
+      "pct_change_6": -7.547169811320742,
+      "change_12": -0.5999999999999996,
+      "pct_change_12": -10.909090909090901,
+      "rolling_3": 5.0,
+      "rolling_4": 5.0249999999999995,
+      "rolling_6": 5.066666666666666,
+      "rolling_12": 5.175,
+      "index_first_100": 61.25000000000001
     }
   ]
 }
