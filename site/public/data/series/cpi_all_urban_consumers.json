@@ -14191,6 +14191,38 @@
       "rolling_6": 334.5441666666666,
       "rolling_12": 331.25891666666666,
       "index_first_100": 264.6870588235294
+    },
+    {
+      "indicator_id": "cpi_all_urban_consumers",
+      "date": "2026-11-01",
+      "value": 337.196,
+      "source": "bls_public_api",
+      "series_id": "CUSR0000SA0",
+      "frequency": "M",
+      "seasonal_adjustment": "SA",
+      "units": "Index 1982-84=100",
+      "realtime_start": null,
+      "realtime_end": null,
+      "footnotes": "",
+      "geography": "US",
+      "geo_id": "US",
+      "geo_label": "US",
+      "entity_key": "cpi_all_urban_consumers|US",
+      "change_1": -0.2799999999999727,
+      "pct_change_1": -0.08296886297098904,
+      "change_3": 3.0650000000000546,
+      "pct_change_3": 0.9173048893996727,
+      "change_4": 4.383000000000038,
+      "pct_change_4": 1.3169557679537869,
+      "change_6": 3.2170000000000414,
+      "pct_change_6": 0.9632342153249374,
+      "change_12": 12.133000000000038,
+      "pct_change_12": 3.7325072370586687,
+      "rolling_3": 336.98999999999995,
+      "rolling_4": 336.27525,
+      "rolling_6": 335.08033333333333,
+      "rolling_12": 332.27,
+      "index_first_100": 264.4674509803922
     }
   ]
 }
